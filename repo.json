@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-worldmap",
+  "kind": "worldmap",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-worldmap/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-worldmap/",
+  "status": "ready"
+}
