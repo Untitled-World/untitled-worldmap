@@ -3,7 +3,7 @@
   "name": "untitled-worldmap",
   "kind": "worldmap",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T07:46:28.422086+00:00",
+  "updatedAt": "2026-12-08T03:53:07.347236+09:00",
   "bundleCount": 11,
   "fileCount": 156,
   "totalBytes": 44447447,
@@ -121,12 +121,13 @@
       "height": 1170
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area06_dsb.png",
+      "path": "contents/april_fool_2022/worldMap_area06_dsb-2.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "f44287ecd77ae64d76c1a7bdb7a9f9a09b7e0f37ac109862dee60fb1f20a94d0",
       "size": 173001,
       "width": 652,
-      "height": 332
+      "height": 332,
+      "sourceName": "worldMap_area06_dsb"
     },
     {
       "path": "contents/april_fool_2022/img_worldMap_areaS05_eff.png",
@@ -145,12 +146,13 @@
       "height": 238
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area01.png",
+      "path": "contents/april_fool_2022/worldMap_area01-2.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "d6e1a2e8c48e98fa43bfeffeb8cf5677581d11e218ba76870da10a8c9b7429cb",
       "size": 85326,
       "width": 402,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area01"
     },
     {
       "path": "contents/april_fool_2022/icon_lock_wh.png",
@@ -169,12 +171,13 @@
       "height": 512
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area04_dsb.png",
+      "path": "contents/april_fool_2022/worldMap_area04_dsb-2.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "1ecca129087776c361645cf314951234335f4d1b775124dc2ff4b7633df90ea7",
       "size": 37982,
       "width": 241,
-      "height": 272
+      "height": 272,
+      "sourceName": "worldMap_area04_dsb"
     },
     {
       "path": "contents/april_fool_2022/worldMap_area04.png",
@@ -185,12 +188,13 @@
       "height": 272
     },
     {
-      "path": "contents/april_fool_2022/worldMap_chatRoom.png",
+      "path": "contents/april_fool_2022/worldMap_chatRoom-2.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "6506d3466e4ca5b06fb5aa15090e56ec70da0e229c2bfa5b594b7a13851f1097",
       "size": 27008,
       "width": 191,
-      "height": 176
+      "height": 176,
+      "sourceName": "worldMap_chatRoom"
     },
     {
       "path": "contents/april_fool_2022/img_worldMap_areaS10_eff.png",
@@ -233,12 +237,13 @@
       "height": 238
     },
     {
-      "path": "contents/april_fool_2022/text_playlist.png",
+      "path": "contents/april_fool_2022/text_playlist-2.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "cba8a9fd2a53e1d426da0579a463b4a3a2b931cd8a83a5d613b870ba369ec663",
       "size": 2202,
       "width": 220,
-      "height": 34
+      "height": 34,
+      "sourceName": "text_playlist"
     },
     {
       "path": "contents/april_fool_2022/worldMap_aprilfool.png",
@@ -273,12 +278,13 @@
       "height": 412
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area06.png",
+      "path": "contents/april_fool_2022/worldMap_area06-2.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "ae8b88f802df9714d08a66bef33c302398b3a6032b670854bf2420eec929c978",
       "size": 195411,
       "width": 652,
-      "height": 332
+      "height": 332,
+      "sourceName": "worldMap_area06"
     },
     {
       "path": "contents/april_fool_2022/img_worldMap_areaS09_eff.png",
@@ -297,12 +303,13 @@
       "height": 92
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area03.png",
+      "path": "contents/april_fool_2022/worldMap_area03-2.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "f7edd75935af8a9bedf07b69490724ca8fcf0c41f471a17cff4d499bbf120570",
       "size": 159861,
       "width": 512,
-      "height": 382
+      "height": 382,
+      "sourceName": "worldMap_area03"
     },
     {
       "path": "contents/april_fool_2022/worldmap.png",
@@ -329,36 +336,40 @@
       "height": 346
     },
     {
-      "path": "contents/april_fool_2022/text_playlist-2.png",
+      "path": "contents/april_fool_2022/text_playlist.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "0e24233503e274c2896f00f34476c701bb7c0811629cfbdc9ac857f893ce8da0",
       "size": 1996,
       "width": 220,
-      "height": 34
+      "height": 34,
+      "sourceName": "text_playlist-2"
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area01-2.png",
+      "path": "contents/april_fool_2022/worldMap_area01.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "36957761307a5801ffbf83fe6bcd19b403b3e2b57bbd7f3738ae478029f35449",
       "size": 88639,
       "width": 402,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area01-2"
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area04_dsb-2.png",
+      "path": "contents/april_fool_2022/worldMap_area04_dsb.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "7c272490f6a667bb42b40c3e81610a8cbab6d54d5993e26dc1f30dcf5e8a39ac",
       "size": 38498,
       "width": 248,
-      "height": 272
+      "height": 272,
+      "sourceName": "worldMap_area04_dsb-2"
     },
     {
-      "path": "contents/april_fool_2022/worldMap_chatRoom-2.png",
+      "path": "contents/april_fool_2022/worldMap_chatRoom.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "946c6991b6185e77e9a428c1e9e100d6e5bb450ecf44cfa369813ad48a68e3c1",
       "size": 26918,
       "width": 191,
-      "height": 176
+      "height": 176,
+      "sourceName": "worldMap_chatRoom-2"
     },
     {
       "path": "contents/april_fool_2022/worldMap_area02-2.png",
@@ -369,20 +380,22 @@
       "height": 238
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area05_dsb.png",
+      "path": "contents/april_fool_2022/worldMap_area05_dsb-2.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "c95613f98745e0b80a4cf2e3ca92af1ce5e297be92ffb61d5d75b2636a2216b9",
       "size": 24802,
       "width": 134,
-      "height": 233
+      "height": 233,
+      "sourceName": "worldMap_area05_dsb"
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area06_dsb-2.png",
+      "path": "contents/april_fool_2022/worldMap_area06_dsb.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "6637d23e05070ec5ffa085c9a189dba104af2244425b448cd39fe0c99640517d",
       "size": 180046,
       "width": 652,
-      "height": 332
+      "height": 332,
+      "sourceName": "worldMap_area06_dsb-2"
     },
     {
       "path": "contents/april_fool_2022/img_worldMap_areaS08_dsb.png",
@@ -417,12 +430,13 @@
       "height": 382
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area03-2.png",
+      "path": "contents/april_fool_2022/worldMap_area03.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "46d085c4c6fa777594565fe45f139af03c3c9b1336b14559431fd7eb8131eb68",
       "size": 163522,
       "width": 512,
-      "height": 382
+      "height": 382,
+      "sourceName": "worldMap_area03-2"
     },
     {
       "path": "contents/april_fool_2022/worldMap_area01_dsb.png",
@@ -433,20 +447,22 @@
       "height": 236
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area06-2.png",
+      "path": "contents/april_fool_2022/worldMap_area06.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "f7c17f1770ccdb6cb7cf9c9a0ae855f4325e392213967731480c99ac402f24fa",
       "size": 202379,
       "width": 652,
-      "height": 332
+      "height": 332,
+      "sourceName": "worldMap_area06-2"
     },
     {
-      "path": "contents/april_fool_2022/worldMap_area05_dsb-2.png",
+      "path": "contents/april_fool_2022/worldMap_area05_dsb.png",
       "bundleName": "worldmap/contents/april_fool_2022",
       "sha256": "0124a393993c13a688ed458f29180b962e2f43f5ca2e204949b8ea0e23e8e78b",
       "size": 24784,
       "width": 134,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area05_dsb-2"
     },
     {
       "path": "contents/april_fool_2022/img_worldMap_areaS09.png",
@@ -609,12 +625,13 @@
       "height": 512
     },
     {
-      "path": "contents/collaboration/area22/tex_mask.png",
+      "path": "contents/collaboration/area22/tex_mask-2.png",
       "bundleName": "worldmap/contents/collaboration/area22",
       "sha256": "7c2cf171da27d773fe76d3dbf334ba1c3fe7d07dec2e8c8f26f80668a68ec431",
       "size": 5568,
       "width": 441,
-      "height": 249
+      "height": 249,
+      "sourceName": "tex_mask"
     },
     {
       "path": "contents/collaboration/area22/img_worldMap_areaS22.png",
@@ -625,20 +642,22 @@
       "height": 420
     },
     {
-      "path": "contents/collaboration/area22/tex_mask-2.png",
+      "path": "contents/collaboration/area22/tex_mask.png",
       "bundleName": "worldmap/contents/collaboration/area22",
       "sha256": "4986570ce50c1b307f5883e9ee4a98f3328b98fb12ced60971fe03d0b2a4192a",
       "size": 6813,
       "width": 522,
-      "height": 420
+      "height": 420,
+      "sourceName": "tex_mask-2"
     },
     {
-      "path": "contents/collaboration/area23/tex_mask.png",
+      "path": "contents/collaboration/area23/tex_mask-2.png",
       "bundleName": "worldmap/contents/collaboration/area23",
       "sha256": "21bcef3d9e9730c429ebf9b6932d6aaca1b497f64efffcb655ce21966161cf05",
       "size": 5964,
       "width": 442,
-      "height": 249
+      "height": 249,
+      "sourceName": "tex_mask"
     },
     {
       "path": "contents/collaboration/area23/tex_light_anim.png",
@@ -665,12 +684,13 @@
       "height": 2
     },
     {
-      "path": "contents/collaboration/area23/tex_mask-2.png",
+      "path": "contents/collaboration/area23/tex_mask.png",
       "bundleName": "worldmap/contents/collaboration/area23",
       "sha256": "971c2102fd7fd5c3ed2ae5221ccee3dcbbe5d1581bded886c43406d2958cd817",
       "size": 6124,
       "width": 480,
-      "height": 355
+      "height": 355,
+      "sourceName": "tex_mask-2"
     },
     {
       "path": "contents/collaboration/area23/img_worldMap_areaS23.png",
@@ -793,20 +813,22 @@
       "height": 420
     },
     {
-      "path": "contents/normal/worldMap_chatRoom.png",
+      "path": "contents/normal/worldMap_chatRoom-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "b54103818aa79ef3591253984d621204788cf7fedfcfd5299dec7d3183e6e799",
       "size": 26993,
       "width": 191,
-      "height": 176
+      "height": 176,
+      "sourceName": "worldMap_chatRoom"
     },
     {
-      "path": "contents/normal/worldMap_area01_dsb.png",
+      "path": "contents/normal/worldMap_area01_dsb-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "3896063b4780e9275aab1cd9283a883f06f7f0c5365922f03936231e7562cf88",
       "size": 74106,
       "width": 402,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area01_dsb"
     },
     {
       "path": "contents/normal/img_worldMap_areaS27_evolved.png",
@@ -833,12 +855,13 @@
       "height": 512
     },
     {
-      "path": "contents/normal/text_playlist.png",
+      "path": "contents/normal/text_playlist-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "cba8a9fd2a53e1d426da0579a463b4a3a2b931cd8a83a5d613b870ba369ec663",
       "size": 2202,
       "width": 220,
-      "height": 34
+      "height": 34,
+      "sourceName": "text_playlist"
     },
     {
       "path": "contents/normal/worldMap_area06_dsb.png",
@@ -849,12 +872,13 @@
       "height": 332
     },
     {
-      "path": "contents/normal/worldMap_chatRoom-2.png",
+      "path": "contents/normal/worldMap_chatRoom.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "b0aeda765a085ee7ed9b2c107d6af447b49e83d6644542960a1cb26523032553",
       "size": 26908,
       "width": 191,
-      "height": 176
+      "height": 176,
+      "sourceName": "worldMap_chatRoom-2"
     },
     {
       "path": "contents/normal/worldMap_area06_dsb-2.png",
@@ -865,12 +889,13 @@
       "height": 332
     },
     {
-      "path": "contents/normal/worldMap_area02_dsb.png",
+      "path": "contents/normal/worldMap_area02_dsb-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "7f40f7cc69120fff310a933c45faf39387ec6c424a51b6d186a3d9f0db07e1e6",
       "size": 69723,
       "width": 472,
-      "height": 238
+      "height": 238,
+      "sourceName": "worldMap_area02_dsb"
     },
     {
       "path": "contents/normal/img_worldMap_areaS10.png",
@@ -881,12 +906,13 @@
       "height": 420
     },
     {
-      "path": "contents/normal/worldMap_area04_dsb.png",
+      "path": "contents/normal/worldMap_area04_dsb-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "18e2be2966d159852c380410742229669947726a611e5953af829360564acee3",
       "size": 37976,
       "width": 241,
-      "height": 272
+      "height": 272,
+      "sourceName": "worldMap_area04_dsb"
     },
     {
       "path": "contents/normal/img_worldMap_areaS27_evolved_eff.png",
@@ -897,12 +923,13 @@
       "height": 512
     },
     {
-      "path": "contents/normal/worldMap_area05.png",
+      "path": "contents/normal/worldMap_area05-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "2987088cefae984918ac2d98a7d898b19e15a08e4d1996efd13fa30fb3eb4b4e",
       "size": 26163,
       "width": 134,
-      "height": 233
+      "height": 233,
+      "sourceName": "worldMap_area05"
     },
     {
       "path": "contents/normal/img_worldMap_areaS07.png",
@@ -921,12 +948,13 @@
       "height": 346
     },
     {
-      "path": "contents/normal/icon_lock_wh.png",
+      "path": "contents/normal/icon_lock_wh-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "db107ba963b636477d53c8247254c0a4c240f91a1e5e3ba436d12e231684a483",
       "size": 1570,
       "width": 80,
-      "height": 92
+      "height": 92,
+      "sourceName": "icon_lock_wh"
     },
     {
       "path": "contents/normal/worldMap_area04.png",
@@ -945,20 +973,22 @@
       "height": 412
     },
     {
-      "path": "contents/normal/worldMap_area01.png",
+      "path": "contents/normal/worldMap_area01-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "1e0ff093a2bac9b3805c45654c129212cd425430875a6703f2c7e011246050f4",
       "size": 85319,
       "width": 402,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area01"
     },
     {
-      "path": "contents/normal/worldMap_area04_dsb-2.png",
+      "path": "contents/normal/worldMap_area04_dsb.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "1158010a0f0e06bb6e98ddccc8b405126e007d42f69a89d363cafc3ef7a9a1d6",
       "size": 38493,
       "width": 248,
-      "height": 272
+      "height": 272,
+      "sourceName": "worldMap_area04_dsb-2"
     },
     {
       "path": "contents/normal/worldmap.png",
@@ -969,12 +999,13 @@
       "height": 1323
     },
     {
-      "path": "contents/normal/worldMap_area05_dsb.png",
+      "path": "contents/normal/worldMap_area05_dsb-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "c95613f98745e0b80a4cf2e3ca92af1ce5e297be92ffb61d5d75b2636a2216b9",
       "size": 24802,
       "width": 134,
-      "height": 233
+      "height": 233,
+      "sourceName": "worldMap_area05_dsb"
     },
     {
       "path": "contents/normal/img_worldMap_areaS10_dsb.png",
@@ -1001,20 +1032,22 @@
       "height": 512
     },
     {
-      "path": "contents/normal/worldMap_area03_dsb.png",
+      "path": "contents/normal/worldMap_area03_dsb-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "9cf41f3e9694eefd6981c4d8d4667011c8e090f5eeb87547f24ce2495433c0e2",
       "size": 143078,
       "width": 512,
-      "height": 382
+      "height": 382,
+      "sourceName": "worldMap_area03_dsb"
     },
     {
-      "path": "contents/normal/worldMap_area07_dsb.png",
+      "path": "contents/normal/worldMap_area07_dsb-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "ced0da83b000bf23570ea26b7d7df9ab7222e1ecc3bb8c993ae7292f2f8fe205",
       "size": 343675,
       "width": 768,
-      "height": 412
+      "height": 412,
+      "sourceName": "worldMap_area07_dsb"
     },
     {
       "path": "contents/normal/worldMap_area07-2.png",
@@ -1025,28 +1058,31 @@
       "height": 412
     },
     {
-      "path": "contents/normal/worldMap_area01_dsb-2.png",
+      "path": "contents/normal/worldMap_area01_dsb.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "3ce6a1e3070432828ac7e0929e4430968e8832d8e56bac43d7053786cf35a5db",
       "size": 76907,
       "width": 402,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area01_dsb-2"
     },
     {
-      "path": "contents/normal/worldMap_area05-2.png",
+      "path": "contents/normal/worldMap_area05.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "e97cd428aef7fa6fcad51ec5f52392245f013cce8f2721321af6d1c9e630fd5d",
       "size": 26249,
       "width": 134,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area05-2"
     },
     {
-      "path": "contents/normal/worldMap_area05_dsb-2.png",
+      "path": "contents/normal/worldMap_area05_dsb.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "0124a393993c13a688ed458f29180b962e2f43f5ca2e204949b8ea0e23e8e78b",
       "size": 24784,
       "width": 134,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area05_dsb-2"
     },
     {
       "path": "contents/normal/img_worldMap_areaS08_eff.png",
@@ -1073,12 +1109,13 @@
       "height": 346
     },
     {
-      "path": "contents/normal/icon_lock_wh-2.png",
+      "path": "contents/normal/icon_lock_wh.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "d82d743778d2b130cd01a2d1b5cab8a91ca1f15714802bc581f718d6d52b8c90",
       "size": 1496,
       "width": 80,
-      "height": 92
+      "height": 92,
+      "sourceName": "icon_lock_wh-2"
     },
     {
       "path": "contents/normal/img_worldMap_areaS09.png",
@@ -1113,36 +1150,40 @@
       "height": 382
     },
     {
-      "path": "contents/normal/text_playlist-2.png",
+      "path": "contents/normal/text_playlist.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "0e24233503e274c2896f00f34476c701bb7c0811629cfbdc9ac857f893ce8da0",
       "size": 1996,
       "width": 220,
-      "height": 34
+      "height": 34,
+      "sourceName": "text_playlist-2"
     },
     {
-      "path": "contents/normal/worldMap_area07_dsb-2.png",
+      "path": "contents/normal/worldMap_area07_dsb.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "e5860a4f174067fec6f545efba450e918a97dffbf93b6c42d1d7133587ef9280",
       "size": 354547,
       "width": 768,
-      "height": 412
+      "height": 412,
+      "sourceName": "worldMap_area07_dsb-2"
     },
     {
-      "path": "contents/normal/worldMap_area01-2.png",
+      "path": "contents/normal/worldMap_area01.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "0d95c025aa49f6eab24ee0cad392223498a25d54601d18662a0ccc3e6eded531",
       "size": 88617,
       "width": 402,
-      "height": 236
+      "height": 236,
+      "sourceName": "worldMap_area01-2"
     },
     {
-      "path": "contents/normal/worldMap_area03_dsb-2.png",
+      "path": "contents/normal/worldMap_area03_dsb.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "0628687fb878f3bfdd41e815bee6788c7f7d4e89b256afa8985707b658eb98e0",
       "size": 147304,
       "width": 512,
-      "height": 382
+      "height": 382,
+      "sourceName": "worldMap_area03_dsb-2"
     },
     {
       "path": "contents/normal/img_worldMap_areaS27.png",
@@ -1153,12 +1194,13 @@
       "height": 420
     },
     {
-      "path": "contents/normal/worldMap_area06.png",
+      "path": "contents/normal/worldMap_area06-2.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "ae8b88f802df9714d08a66bef33c302398b3a6032b670854bf2420eec929c978",
       "size": 195411,
       "width": 652,
-      "height": 332
+      "height": 332,
+      "sourceName": "worldMap_area06"
     },
     {
       "path": "contents/normal/img_worldMap_areaS09_dsb.png",
@@ -1169,12 +1211,13 @@
       "height": 346
     },
     {
-      "path": "contents/normal/worldMap_area02_dsb-2.png",
+      "path": "contents/normal/worldMap_area02_dsb.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "3b029217839a0a5a9e1ffe380037fe698cc9396008bc286bfb692f317bcdfe2e",
       "size": 74900,
       "width": 472,
-      "height": 238
+      "height": 238,
+      "sourceName": "worldMap_area02_dsb-2"
     },
     {
       "path": "contents/normal/worldMap_area04-2.png",
@@ -1201,12 +1244,13 @@
       "height": 512
     },
     {
-      "path": "contents/normal/worldMap_area06-2.png",
+      "path": "contents/normal/worldMap_area06.png",
       "bundleName": "worldmap/contents/normal",
       "sha256": "f7c17f1770ccdb6cb7cf9c9a0ae855f4325e392213967731480c99ac402f24fa",
       "size": 202379,
       "width": 652,
-      "height": 332
+      "height": 332,
+      "sourceName": "worldMap_area06-2"
     },
     {
       "path": "contents/normal/img_worldMap_areaS08_dsb.png",
